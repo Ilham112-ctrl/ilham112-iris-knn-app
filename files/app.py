@@ -109,7 +109,7 @@ def teks_param(algo, p):
 
 # ----------------------------------------------------------------- sidebar
 with st.sidebar:
-    st.header("⚙️ Pengaturan")
+    st.header("Pengaturan")
     ds = st.selectbox("Dataset", list(DATASETS))
     algo = st.selectbox("Algoritma", list(ALGORITMA))
     X, y = muat_data(ds)
@@ -124,11 +124,11 @@ NAMA_KELAS = DATASETS[ds]["kelas"]
 hasil = eksperimen(ds, algo)
 terbaik = cari_terbaik(hasil)
 
-st.title("📊 Demo Machine Learning")
+st.title("Demo Machine Learning")
 st.caption("Kelompok 6 - Teknik Informatika")
 st.caption(f"Dataset **{ds}** · Algoritma **{algo}**")
 
-tab_pred, tab_eks, tab_bandingan = st.tabs(["🔮 Prediksi", "📊 Hasil Eksperimen", "⚖️ Perbandingan Algoritma"])
+tab_pred, tab_eks, tab_bandingan = st.tabs(["Prediksi", "Hasil Eksperimen", "Perbandingan Algoritma"])
 
 # ---------------------------------------------------------------- PREDIKSI
 with tab_pred:
