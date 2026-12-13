@@ -1,4 +1,4 @@
-# Demo Klasifikasi Machine Learning (Streamlit)
+# Demo Machine Learning (Streamlit)
 
 Dataset: Iris, Balance Scale. Algoritma: KNN, Decision Tree, Naive Bayes.
 
