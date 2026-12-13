@@ -16,7 +16,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
-st.set_page_config(page_title="Demo Klasifikasi Machine Learning", page_icon="🤖", layout="wide")
+st.set_page_config(page_title="Demo Machine Learning", layout="wide")
 
 BASE = Path(__file__).parent
 
