@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import joblib
 import pandas as pd
 import streamlit as st
@@ -6,8 +8,8 @@ st.set_page_config(page_title="Klasifikasi Iris dengan KNN", page_icon="🌸")
 
 @st.cache_resource
 def muat_model():
-    return joblib.load("model_iris_knn.joblib")
-
+    return joblib.load(Path(__file__).parent / "model_iris_knn.joblib")
+    
 paket = muat_model()
 model, fitur, batas = paket["model"], paket["fitur"], paket["batas"]
 
