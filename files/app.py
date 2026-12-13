@@ -124,7 +124,8 @@ NAMA_KELAS = DATASETS[ds]["kelas"]
 hasil = eksperimen(ds, algo)
 terbaik = cari_terbaik(hasil)
 
-st.title("🤖 Demo Klasifikasi Machine Learning")
+st.title("📊 Demo Machine Learning")
+st.caption("Kelompok 6 - Teknik Informatika")
 st.caption(f"Dataset **{ds}** · Algoritma **{algo}**")
 
 tab_pred, tab_eks, tab_bandingan = st.tabs(["🔮 Prediksi", "📊 Hasil Eksperimen", "⚖️ Perbandingan Algoritma"])
