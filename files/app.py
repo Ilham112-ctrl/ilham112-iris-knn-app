@@ -15,7 +15,7 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
-st.set_page_config(page_title="Klasifikasi Iris dengan KNN", page_icon="🌸", layout="wide")
+st.set_page_config(page_title="Klasifikasi Iris dengan KNN", layout="wide")
 
 SKENARIO = {"80:20": 0.20, "70:30": 0.30, "60:40": 0.40}
 K_RANGE = range(1, 21)
